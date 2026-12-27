@@ -14,4 +14,4 @@ Over time, we plan to add various control methods to the machine to make it easi
 (**Note: We built this machine solely for our own use. We are making the engineering drawings, control board schematics, and source code publicly available so that anyone, anywhere in the world—who might otherwise be unable to acquire professional-grade equipment due to high costs, lack of availability, or other constraints—can use these designs to meet their needs.**)
 If you have any ideas, we would appreciate your contribution! You can help us by forking this repository and implementing your own modifications.
 
-❤ Fartoos Team
+❤ Fartoos Teams
